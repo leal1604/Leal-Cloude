@@ -49,7 +49,7 @@ Depois acrescente o guia novo à tabela "Os guias" em `index.html`.
 
 ## Por preencher antes de publicar
 - **E-mail de contacto:** aparece como espaço a preencher em Sobre, Transparência e Privacidade (procure `e-mail de contacto a definir` em `tools/gerar.py`).
-- **Fotografia da página inicial:** é provisória (um gato do Wikimedia Commons, com crédito no rodapé). Troque por uma foto vossa em `assets/img/` e atualize `index.html`.
+- **Fotografias:** são provisórias (Wikimedia Commons, com crédito no rodapé). Troque por fotos vossas em `assets/img/` e atualize `index.html`.
 - **Domínio:** ainda não definido. Depois de escolhido, criar `sitemap.xml` e `robots.txt`.
 - **Promessa editorial:** a página de transparência diz "Não mostramos produtos que achamos maus por darem comissão" e "Não inventamos opiniões nem testes que não fizemos". Confirme que concorda.
 
@@ -85,4 +85,11 @@ Fotos próprias, comparações claras e experiência real sempre que possível. 
 As percentagens são ilustrativas e não correspondem a taxas confirmadas de nenhuma categoria.
 
 ## Design
-Feito com a skill Hallmark, tema Grid: papel branco, tinta azul-escura, tipos Radio Canada Big e Radio Canada, um azul ultramarino para secções e um vermelho suíço para o aviso de comissão.
+Feito com a skill Hallmark (tema Grid) e depois tornado mais colorido: amarelo, coral, verde-menta e azul-céu ao lado do azul ultramarino, cartões arredondados e um vermelho para o aviso de comissão. Tipos Radio Canada Big e Radio Canada.
+
+O logótipo é um cartão com a foto de um corgi (`assets/img/logo-corgi-256.jpg`). As fotos atuais são do Wikimedia Commons, com crédito no rodapé da página inicial:
+- corgi (logótipo e abertura): CC0, Huoadg5888
+- gato: CC BY-SA 3.0, Alvesgaspar
+- golden retriever: CC BY-SA 4.0, Dietmar Rabich
+
+Quando tiverem fotos próprias, troquem estes ficheiros e atualizem os créditos.

@@ -26,7 +26,10 @@ def nav(prefixo, atual=""):
 
   <header class="nav">
     <div class="container nav__row">
-      <a class="wordmark" href="{prefixo}index.html" aria-label="World Pets, página inicial"><b>World</b><span>Pets</span></a>
+      <a class="wordmark" href="{prefixo}index.html" aria-label="World Pets, página inicial">
+        <span class="wordmark__pic"><img src="{prefixo}assets/img/logo-corgi-256.jpg" width="256" height="256" alt=""></span>
+        <b>World</b><span>Pets</span>
+      </a>
       <nav aria-label="Principal">
         <ul class="nav__links">
           {item(prefixo + "index.html#guias", "Guias", "guias")}
@@ -60,7 +63,7 @@ def rodape(prefixo):
   <script src="{prefixo}assets/js/afiliados.js" defer></script>"""
 
 
-def pagina(titulo, descricao, prefixo, corpo, atual=""):
+def pagina(titulo, descricao, prefixo, corpo, atual="", tom="tone-info"):
     return f"""<!doctype html>
 <html lang="pt-PT">
 <head>
@@ -68,14 +71,14 @@ def pagina(titulo, descricao, prefixo, corpo, atual=""):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{titulo} | World Pets</title>
   <meta name="description" content="{descricao}">
-  <meta name="theme-color" content="#f7f6f2">
+  <meta name="theme-color" content="#f6d34a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{prefixo}assets/css/site.css">
-  <link rel="icon" href="{prefixo}assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{prefixo}assets/img/logo-corgi-256.jpg" type="image/jpeg">
 </head>
-<body>
+<body class="{tom}">
 {nav(prefixo, atual)}
 
   <main id="conteudo">
@@ -146,7 +149,8 @@ def guia(g, todos):
         </ul>
       </div>
     </section>"""
-    return pagina(g["titulo"], g["descricao"], "../", corpo, "guias")
+    tom = "tone-caes" if g["para"] == "Cães" else "tone-gatos"
+    return pagina(g["titulo"], g["descricao"], "../", corpo, "guias", tom)
 
 
 METODO_PESQUISA = "Pesquisa e comparação de características. Não testámos estes produtos em casa."

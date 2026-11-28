@@ -2,6 +2,7 @@
  * hero: Corridor, hung from column 1 (the theme never centres text) · nav: edge-aligned · footer: letter close · imagery: one library stand-in (a cat), the rest type and fields · signature: the affiliate disclosure set as the page's loudest statement, on the one red field
  * axes: light/grotesk-sans/cool · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: P, a buying-guide blog argues little; it takes a side on honesty (we say what we did not test, the commission is printed in red) */
+/* redesign by request: more colour (sun, coral, mint, sky beside the ultramarine and the red), rounded cards, photographs in colour, a dog photo card in the wordmark */
 /* waive 58: guide pages are long documents read top to bottom; the 450-word budget holds on the home page only */
 /* waive 44c, 77, 78, 79 on guias/*, sobre, transparencia, privacidade: Long Document pages open on a title block, not a hero, and their h2s are document heads at --text-2xl */
 /* waive 49b: guide titles in the index are headlines and wrap by design on phones */
@@ -187,3 +188,107 @@ body { font-size: 1.0625rem; line-height: 1.55; }
 @media (max-width: 60rem) { .hero { min-height: auto; padding-block: var(--space-3xl); } }
 @media (max-width: 82rem) { .toc { display: none; } .prose { grid-column: 2 / span 9; } }
 @media (max-width: 60rem) { .prose { grid-column: 1 / -1; } }
+
+/* =====================================================================
+   v2: more colour, rounded cards, a dog photo card in the wordmark
+   ===================================================================== */
+:root {
+  --color-paper: oklch(98% 0.012 90);
+  --color-sun: oklch(88% 0.15 92);
+  --color-sun-soft: oklch(95% 0.07 92);
+  --color-coral: oklch(74% 0.15 38);
+  --color-coral-soft: oklch(92% 0.05 38);
+  --color-mint: oklch(87% 0.09 168);
+  --color-mint-soft: oklch(95% 0.04 168);
+  --color-sky: oklch(85% 0.08 235);
+  --color-sky-soft: oklch(94% 0.035 235);
+  --color-on-tone: oklch(19% 0.022 266);
+  --radius-card: 22px;
+  --radius-pic: 28px;
+  --radius-pill: 999px;
+}
+
+/* photographs in colour, in rounded cards */
+[data-slot] > img { filter: none; mix-blend-mode: normal; }
+[data-slot]:has(> img)::before { content: none; }
+[data-slot]:has(> img) { outline: 0; }
+
+/* wordmark: a dog photo card beside the name */
+.wordmark { grid-template-columns: auto auto; align-items: center; column-gap: var(--space-sm); }
+.wordmark::before { content: none; }
+.wordmark__pic { grid-row: span 2; display: block; width: 3.1em; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: var(--color-sun); box-shadow: 0 0 0 3px var(--color-sun); transform: rotate(-4deg); transition: transform var(--dur-short) var(--ease-out); }
+.wordmark__pic img { width: 100%; height: 100%; object-fit: cover; }
+.wordmark:hover .wordmark__pic { transform: rotate(0deg); }
+.wordmark b { align-self: end; }
+.wordmark > span:last-child { align-self: start; }
+
+/* buttons: pills */
+.btn { border-radius: var(--radius-pill); }
+
+/* hero on the sun */
+.hero--sun { background: var(--color-sun); color: var(--color-on-tone); }
+.hero--sun .hero__text { grid-column: 1 / span 7; align-self: center; }
+.hero--sun h1 { font-size: clamp(3rem, 6.6vw, 6.75rem); max-width: 11ch; }
+.hero__pic { grid-column: 8 / span 5; margin: 0; aspect-ratio: 4 / 5; max-height: 72dvh; justify-self: end; width: 100%; border-radius: var(--radius-pic); box-shadow: 14px 14px 0 var(--color-coral); transform: rotate(2deg); }
+.hero__pic img { object-position: 50% 35%; }
+.hero--sun .link:hover { color: var(--color-mark); }
+
+/* letter: two photo cards */
+.letter__pics { grid-column: 9 / span 4; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); align-self: center; }
+.pic { margin: 0; aspect-ratio: 3 / 4; border-radius: var(--radius-pic); }
+.pic--mint { box-shadow: 0 0 0 6px var(--color-mint); transform: rotate(-3deg); }
+.pic--coral { box-shadow: 0 0 0 6px var(--color-coral); transform: rotate(3deg) translateY(var(--space-xl)); }
+.pic--mint img { object-position: 50% 30%; }
+.pic--coral img { object-position: 60% 40%; }
+
+/* how we choose: colour cards on the ultramarine */
+.how__cards { grid-column: 5 / span 8; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.tile { display: grid; gap: var(--space-sm); align-content: start; padding: var(--space-xl); border-radius: var(--radius-card); color: var(--color-on-tone); min-height: 200px; }
+.tile h3 { font-size: var(--text-title); }
+.tile--sun { background: var(--color-sun); }
+.tile--coral { background: var(--color-coral); }
+.tile--mint { background: var(--color-mint); }
+.tile--sky { background: var(--color-sky); }
+
+/* guides: colour cards */
+.guide-cards { grid-column: 1 / -1; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.guide-card { position: relative; display: flex; flex-direction: column; gap: var(--space-md); padding: var(--space-xl); border-radius: var(--radius-card); color: var(--color-on-tone); min-height: 220px; transition: transform var(--dur-short) var(--ease-out); }
+.guide-card:hover { transform: translateY(-3px); }
+.guide-card h3 { font-size: var(--text-xl); max-width: 22ch; }
+.guide-card h3 a { color: inherit; text-decoration: none; }
+.guide-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.guide-card h3 a:focus-visible { outline: none; }
+.guide-card:has(a:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.guide-card__meta { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); font-weight: 500; }
+.chip { justify-self: start; padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper); font-size: var(--text-sm); font-weight: 500; }
+.index__next { margin-top: var(--space-md); }
+
+/* statement: rounded red card inside the page */
+.field--mark .statement__text p.statement__big { max-width: 28ch; }
+
+/* footer on the sky */
+.footer { background: var(--color-sky-soft); }
+.footer__legal { color: var(--color-ink-2); }
+
+/* guide and info pages: coloured title band */
+.doc__head { background: var(--tone, var(--color-mint-soft)); }
+.tone-gatos { --tone: var(--color-coral-soft); }
+.tone-caes { --tone: var(--color-sky-soft); }
+.tone-info { --tone: var(--color-mint-soft); }
+.disclosure { background: var(--color-sun); }
+.disclosure__row strong::before { border-radius: 4px; }
+.prose .note { background: var(--color-sun-soft); border-radius: var(--radius-card); }
+.shop { border-radius: var(--radius-card); }
+.more { background: var(--color-mint-soft); }
+.compare tbody tr:nth-child(odd) { background: var(--color-sun-soft); }
+.compare th:first-child, .compare td:first-child { padding-left: var(--space-sm); }
+
+@media (max-width: 60rem) {
+  .hero--sun .hero__text, .hero__pic, .letter__pics, .how__cards { grid-column: 1 / -1; }
+  .hero__pic { justify-self: start; max-width: 26rem; max-height: none; }
+  .letter__pics { max-width: 28rem; }
+}
+@media (max-width: 40rem) {
+  .how__cards, .guide-cards { grid-template-columns: minmax(0, 1fr); }
+  .hero__pic { box-shadow: 8px 8px 0 var(--color-coral); }
+}
