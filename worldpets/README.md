@@ -6,16 +6,20 @@ Blog de guias práticos e comparações para quem vive com animais em Portugal, 
 
 ## O que já está feito
 
-| Página | Ficheiro |
-|---|---|
-| Página inicial (carta de apresentação, como escolhemos, índice dos guias, aviso de comissão) | `index.html` |
-| Guia 1: Como escolher um arranhador para um apartamento pequeno | `guias/arranhador-apartamento-pequeno.html` |
-| Guia 2: Transportadoras para gatos: tamanho, abertura e limpeza | `guias/transportadoras-para-gatos.html` |
-| Guia 3: Camas laváveis para cães: o que comparar antes de comprar | `guias/camas-lavaveis-para-caes.html` |
-| Guia 4: Como reduzir a areia espalhada pela casa | `guias/areia-espalhada-pela-casa.html` |
-| Links de afiliado e transparência | `transparencia.html` |
-| Sobre | `sobre.html` |
-| Privacidade | `privacidade.html` |
+O site existe em **português de Portugal** (na raiz) e em **inglês** (na pasta `en/`), com um botão EN/PT no topo de todas as páginas que leva à mesma página na outra língua.
+
+| Página | Português | Inglês |
+|---|---|---|
+| Página inicial | `index.html` | `en/index.html` |
+| Arranhador para apartamento pequeno | `guias/arranhador-apartamento-pequeno.html` | `en/guides/scratching-post-small-flat.html` |
+| Transportadoras para gatos | `guias/transportadoras-para-gatos.html` | `en/guides/cat-carriers.html` |
+| Camas laváveis para cães | `guias/camas-lavaveis-para-caes.html` | `en/guides/washable-dog-beds.html` |
+| Areia espalhada pela casa | `guias/areia-espalhada-pela-casa.html` | `en/guides/cat-litter-tracking.html` |
+| Links de afiliado e transparência | `transparencia.html` | `en/affiliate-disclosure.html` |
+| Sobre | `sobre.html` | `en/about.html` |
+| Privacidade | `privacidade.html` | `en/privacy.html` |
+
+A versão inglesa é pensada para quem fala inglês e vive em Portugal. Os links continuam a ir para a Amazon.es, que pode ser vista em inglês.
 
 Site estático (HTML e CSS). Funciona em qualquer alojamento: HostGator (pasta no cPanel), Netlify, GitHub Pages, etc.
 
@@ -39,18 +43,23 @@ Os links atuais são **pesquisas na Amazon.es** (permitidas pelo programa). Mais
 - **Compras próprias** não contam e são proibidas.
 
 ## Editar ou criar guias
-O conteúdo dos guias e das páginas institucionais está em `tools/gerar.py`. Para alterar ou criar um guia novo, edite esse ficheiro e corra, dentro da pasta `worldpets/`:
+Todas as páginas são geradas a partir de três ficheiros em `tools/`:
+- `conteudo_pt.py`: textos em português (guias e páginas institucionais)
+- `conteudo_en.py`: os mesmos textos em inglês, pela mesma ordem
+- `gerar.py`: o modelo das páginas, a página inicial nas duas línguas e os textos da interface
+
+Para alterar um texto ou criar um guia novo, edite os ficheiros de conteúdo (um guia novo entra nas duas listas, na mesma posição) e corra, dentro da pasta `worldpets/`:
 
 ```
 python3 tools/gerar.py
 ```
 
-Depois acrescente o guia novo à tabela "Os guias" em `index.html`.
+O guia novo aparece sozinho na página inicial das duas línguas.
 
 ## Por preencher antes de publicar
 - **E-mail de contacto:** aparece como espaço a preencher em Sobre, Transparência e Privacidade (procure `e-mail de contacto a definir` em `tools/gerar.py`).
 - **Fotografias:** são provisórias (Wikimedia Commons, com crédito no rodapé). Troque por fotos vossas em `assets/img/` e atualize `index.html`.
-- **Domínio:** ainda não definido. Depois de escolhido, criar `sitemap.xml` e `robots.txt`.
+- **Domínio:** ainda não definido. Depois de escolhido, criar `sitemap.xml` e `robots.txt`, e trocar os links `hreflang` (PT/EN) por endereços completos.
 - **Promessa editorial:** a página de transparência diz "Não mostramos produtos que achamos maus por darem comissão" e "Não inventamos opiniões nem testes que não fizemos". Confirme que concorda.
 
 ## Plano de 90 dias
@@ -85,10 +94,11 @@ Fotos próprias, comparações claras e experiência real sempre que possível. 
 As percentagens são ilustrativas e não correspondem a taxas confirmadas de nenhuma categoria.
 
 ## Design
-Feito com a skill Hallmark (tema Grid) e depois tornado mais colorido: amarelo, coral, verde-menta e azul-céu ao lado do azul ultramarino, cartões arredondados e um vermelho para o aviso de comissão. Tipos Radio Canada Big e Radio Canada.
+Feito com a skill Hallmark (tema Grid) e depois tornado mais colorido: amarelo, coral, verde-menta e azul-céu ao lado do azul ultramarino, cartões arredondados e um aviso de comissão discreto no fim da lista de guias. Tipos Radio Canada Big e Radio Canada.
 
 O logótipo é um cartão com a foto de um corgi (`assets/img/logo-corgi-256.jpg`). As fotos atuais são do Wikimedia Commons, com crédito no rodapé da página inicial:
-- corgi (logótipo e abertura): CC0, Huoadg5888
+- cão e gato juntos (abertura): CC BY-SA 4.0, SeanT313
+- corgi (logótipo): CC0, Huoadg5888
 - gato: CC BY-SA 3.0, Alvesgaspar
 - golden retriever: CC BY-SA 4.0, Dietmar Rabich
 
