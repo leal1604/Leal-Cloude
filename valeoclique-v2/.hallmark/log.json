@@ -1,0 +1,22 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Catalogue (kept order)",
+  "theme": "brand",
+  "axes": "light/roman-serif/warm",
+  "hero": "Stage",
+  "nav": "slab",
+  "footer": "colophon block",
+  "signature": "rank numeral in the serif on every card",
+  "waived": [
+   "8",
+   "58",
+   "49b",
+   "59"
+  ],
+  "prompt": "Vale o Clique, Amazon.es bestseller catalogue for Portugal",
+  "date": "2026-11-29"
+ }
+]
