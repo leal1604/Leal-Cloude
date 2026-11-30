@@ -403,3 +403,9 @@ This license becomes null and void if any of the above conditions are not met.
 DISCLAIMER
 
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.  
+---
+
+## **Skills de terceiros em `.claude/skills/`**
+
+- **Hallmark** (`.claude/skills/hallmark`): MIT License, Copyright (c) 2026 Hallmark contributors. Fonte: https://github.com/Nutlope/hallmark. Texto completo em `.claude/skills/hallmark/LICENSE`. As fotografias de exemplo incluídas vêm do Wikimedia Commons, cada uma com a sua licença e autoria.
+- **HyperFrames** (`.claude/skills/hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video`, `style-sampling`): Apache License 2.0, HeyGen. Fonte: https://github.com/heygen-com/hyperframes (commit 55a015b). Texto completo no ficheiro `LICENSE` de cada pasta.

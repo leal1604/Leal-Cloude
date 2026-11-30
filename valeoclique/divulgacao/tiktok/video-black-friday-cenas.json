@@ -1,0 +1,83 @@
+{
+  "cores": {
+    "fundo": "#0f1e33",
+    "texto": "#FFFFFF",
+    "destaque": "#FF7A00",
+    "suave": "#C9D3E1",
+    "sobreDestaque": "#0f1e33"
+  },
+  "fonte": "Inter",
+  "fonteItalica": "Instrument Serif",
+  "legenda": true,
+  "narracao": "narracao.mp3",
+  "palavras": "palavras.json",
+  "trilha": "trilha.mp3",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "titulo": "Antes de comprar na Black Friday ✋",
+      "destaque": "Black Friday",
+      "fala": "Antes de comprar na Black Friday ✋"
+    },
+    {
+      "tipo": "titulo",
+      "titulo": "5 achados que toda a gente está a comprar",
+      "destaque": "toda a gente",
+      "subtitulo": "Entre os mais vendidos da Amazon.es",
+      "fala": "vê estes 5, entre os mais vendidos da Amazon em Espanha."
+    },
+    {
+      "tipo": "produto",
+      "posicao": "1/5",
+      "imagem": "brita.jpg",
+      "nome": "Filtros BRITA Maxtra Pro (6 un.)",
+      "nota": "4,7",
+      "detalhe": "18 mil avaliações",
+      "fala": "Um, os filtros BRITA, para meses de água filtrada em casa."
+    },
+    {
+      "tipo": "produto",
+      "posicao": "2/5",
+      "imagem": "p100.jpg",
+      "nome": "Tomada inteligente Tapo",
+      "nota": "4,6",
+      "detalhe": "77 mil avaliações",
+      "fala": "Dois, a tomada Tapo, que ligas e desligas pelo telemóvel."
+    },
+    {
+      "tipo": "produto",
+      "posicao": "3/5",
+      "imagem": "c210.jpg",
+      "nome": "Câmara Tapo 360º",
+      "nota": "4,7",
+      "detalhe": "54 mil avaliações",
+      "fala": "Três, a câmara Tapo, que roda 360 graus e mostra a casa no telemóvel."
+    },
+    {
+      "tipo": "produto",
+      "posicao": "4/5",
+      "imagem": "ub500.jpg",
+      "nome": "Adaptador Bluetooth TP-Link",
+      "nota": "4,6",
+      "detalhe": "60 mil avaliações",
+      "fala": "Quatro, o adaptador TP-Link, que põe Bluetooth em qualquer computador."
+    },
+    {
+      "tipo": "produto",
+      "posicao": "5/5",
+      "imagem": "corretor.jpg",
+      "nome": "Corretor de olheiras Maybelline",
+      "nota": "4,5",
+      "detalhe": "30 mil avaliações",
+      "fala": "E cinco, o corretor de olheiras Maybelline, um dos mais vendidos de beleza."
+    },
+    {
+      "tipo": "cta",
+      "chamada": "Qual levavas? Comenta",
+      "palavra": "1 a 5",
+      "promessa": "Preço de hoje em valeoclique.net 🛍️",
+      "fala": "Qual é que levavas? Comenta de 1 a 5 e vê o preço de hoje em valeoclique.net."
+    }
+  ],
+  "volumeTrilha": 0.45
+}
